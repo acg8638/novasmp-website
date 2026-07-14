@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🛒 Mağaza - NovaSMP</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">NovaSMP</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Ana Sayfa</a></li>
+                <li><a href="magaza.html" class="active">🛒 Mağaza</a></li>
+                <li><a href="novacoin.html">💰 NovaCoin</a></li>
+                <li><a href="kurallar.html">📋 Kurallar</a></li>
+                <li><a href="ticket.html">🎫 Destek</a></li>
+                <li><a href="#" class="discord-btn">💬 Discord</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+                <a href="giris.html" class="login-btn">👤 Giriş</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAĞAZA İÇERİĞİ -->
+    <section class="magaza-section" style="padding-top: 100px;">
+        <div class="section-header">
+            <span class="section-tag">🛒 MAĞAZA</span>
+            <h2>NovaSMP Mağazası</h2>
+            <p>Sunucuya özel ürünler ve fırsatlar</p>
+        </div>
+
+        <!-- KAMPANYA BANNER -->
+        <div class="campaign-banner" style="max-width: 1200px; margin: 0 auto 40px; background: linear-gradient(135deg, rgba(0,212,255,0.1), rgba(123,47,252,0.1)); border-radius: 16px; padding: 30px; text-align: center; border: 1px solid rgba(0,212,255,0.2);">
+            <span style="font-size: 14px; color: #ff6b6b; font-weight: 700;">🔥 KAMPANYA</span>
+            <h3 style="font-family: 'Orbitron', monospace; font-size: 28px; margin: 8px 0; background: linear-gradient(135deg, #ff6b6b, #ffd93d); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">2x NovaCoin</h3>
+            <p style="color: #8892b0;">Bugün özel! Tüm alışverişlerde 2 kat NovaCoin kazanın!</p>
+            <span style="display: inline-block; margin-top: 10px; background: rgba(255,107,107,0.2); color: #ff6b6b; padding: 4px 16px; border-radius: 50px; font-size: 13px;">⏰ 24:00'a kadar</span>
+        </div>
+
+        <!-- ÜRÜNLER -->
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 20px;">
+            
+            <!-- ÖZEL ÜYELİKLER -->
+            <h3 style="margin: 30px 0 20px; color: var(--text-light);">👑 Özel Üyelikler</h3>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <span style="font-size: 32px;">💎</span>
+                    <h3>VIP</h3>
+                    <p>Özel ayrıcalıklar, /kit vip</p>
+                    <span style="font-size: 24px; font-weight: 900; color: var(--primary);">₺50</span>
+                    <button class="btn-primary" style="margin-top: 15px; width: 100%;">Satın Al</button>
+                </div>
+                <div class="feature-card" style="border-color: rgba(0,212,255,0.3);">
+                    <span style="font-size: 32px;">⭐</span>
+                    <h3>MegaVIP</h3>
+                    <p>VIP + özel eşyalar, /kit megavip</p>
+                    <span style="font-size: 24px; font-weight: 900; color: var(--primary);">₺125</span>
+                    <button class="btn-primary" style="margin-top: 15px; width: 100%;">Satın Al</button>
+                </div>
+                <div class="feature-card" style="border-color: rgba(123,47,252,0.3);">
+                    <span style="font-size: 32px;">🌟</span>
+                    <h3>UltraVIP</h3>
+                    <p>Tüm ayrıcalıklar, /kit ultravip</p>
+                    <span style="font-size: 24px; font-weight: 900; color: var(--primary);">₺225</span>
+                    <button class="btn-primary" style="margin-top: 15px; width: 100%;">Satın Al</button>
+                </div>
+                <div class="feature-card" style="border-color: #ffd700; background: rgba(255,215,0,0.05);">
+                    <span style="font-size: 32px;">👑</span>
+                    <h3>Sponsor</h3>
+                    <p>En özel ayrıcalıklar, /kit sponsor</p>
+                    <span style="font-size: 24px; font-weight: 900; color: #ffd700;">₺450</span>
+                    <button class="btn-primary" style="margin-top: 15px; width: 100%;">Satın Al</button>
+                </div>
+            </div>
+
+            <!-- ÖZEL EŞYALAR -->
+            <h3 style="margin: 40px 0 20px; color: var(--text-light);">⚔️ Özel Eşyalar</h3>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <span style="font-size: 32px;">⛏️</span>
+                    <h3>Verimlilik X Kazma</h3>
+                    <p>Verimlilik X, Kırılmaz III</p>
+                    <span style="font-size: 24px; font-weight: 900; color: var(--primary);">₺150</span>
+                    <button class="btn-primary" style="margin-top: 15px; width: 100%;">Satın Al</button>
+                </div>
+                <div class="feature-card">
+                    <span style="font-size: 32px;">🦅</span>
+                    <h3>Kırılmaz Elytral</h3>
+                    <p>Kırılmaz III, Onarım</p>
+                    <span style="font-size: 24px; font-weight: 900; color: var(--primary);">₺200</span>
+                    <button class="btn-primary" style="margin-top: 15px; width: 100%;">Satın Al</button>
+                </div>
+            </div>
+
+            <!-- SPAWNERLAR -->
+            <h3 style="margin: 40px 0 20px; color: var(--text-light);">🧟 Spawnerlar</h3>
+            <div class="feature-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+                <div class="feature-card"><span>🐔</span><h3>Tavuk</h3><span style="font-weight: 900; color: var(--primary);">₺10</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+                <div class="feature-card"><span>🐄</span><h3>İnek</h3><span style="font-weight: 900; color: var(--primary);">₺10</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+                <div class="feature-card"><span>🧟</span><h3>Zombi</h3><span style="font-weight: 900; color: var(--primary);">₺15</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+                <div class="feature-card"><span>💀</span><h3>İskelet</h3><span style="font-weight: 900; color: var(--primary);">₺15</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+                <div class="feature-card"><span>🐷</span><h3>Zombi Piglin</h3><span style="font-weight: 900; color: var(--primary);">₺30</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+                <div class="feature-card"><span>🔥</span><h3>Blaze</h3><span style="font-weight: 900; color: var(--primary);">₺40</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+                <div class="feature-card"><span>🛡️</span><h3>Iron Golem</h3><span style="font-weight: 900; color: var(--primary);">₺75</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+                <div class="feature-card"><span>👾</span><h3>Enderman</h3><span style="font-weight: 900; color: var(--primary);">₺120</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+            </div>
+
+            <!-- PAKETLER -->
+            <h3 style="margin: 40px 0 20px; color: var(--text-light);">📦 Paketler</h3>
+            <div class="feature-grid">
+                <div class="feature-card"><span>👾</span><h3>3'lü Enderman</h3><span style="font-weight: 900; color: var(--primary);">₺300</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+                <div class="feature-card"><span>🛡️</span><h3>5'li Golem</h3><span style="font-weight: 900; color: var(--primary);">₺250</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+                <div class="feature-card"><span>🛡️</span><h3>10'lu Golem</h3><span style="font-weight: 900; color: var(--primary);">₺450</span><button class="btn-primary" style="margin-top: 10px; width: 100%; padding: 10px;">Satın Al</button></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="margin-top: 60px;">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">⚡ NovaSMP</div>
+                    <p>Türkiye'nin En İyi Survival RPG Sunucusu</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Hızlı Linkler</h4>
+                    <a href="../index.html">Ana Sayfa</a>
+                    <a href="magaza.html">Mağaza</a>
+                    <a href="novacoin.html">NovaCoin</a>
+                    <a href="kurallar.html">Kurallar</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Kullanıcı</h4>
+                    <a href="giris.html">Giriş Yap</a>
+                    <a href="basvuru.html">Yetkili Başvuru</a>
+                    <a href="ticket.html">Destek Talebi</a>
+                </div>
+                <div class="footer-col">
+                    <h4>İletişim</h4>
+                    <p>💬 discord.gg/novasmp</p>
+                    <p>📧 novasmp@email.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 NovaSMP - Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

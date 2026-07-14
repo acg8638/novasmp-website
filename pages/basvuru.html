@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚠️ Yetkili Başvuru - NovaSMP</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">NovaSMP</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Ana Sayfa</a></li>
+                <li><a href="magaza.html">🛒 Mağaza</a></li>
+                <li><a href="novacoin.html">💰 NovaCoin</a></li>
+                <li><a href="kurallar.html">📋 Kurallar</a></li>
+                <li><a href="ticket.html">🎫 Destek</a></li>
+                <li><a href="#" class="discord-btn">💬 Discord</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+                <a href="giris.html" class="login-btn">👤 Giriş</a>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding-top: 120px; padding-bottom: 60px;">
+        <div class="section-header">
+            <span class="section-tag">⚠️ YETKİLİ BAŞVURU</span>
+            <h2>NovaSMP Ekibine Katıl</h2>
+            <p>Sunucumuzun bir parçası olmak ister misin?</p>
+        </div>
+
+        <div style="max-width: 700px; margin: 0 auto; padding: 0 20px;">
+            <div style="background: var(--bg-card); border-radius: 16px; border: 1px solid var(--glass-border); padding: 40px;">
+                <form onsubmit="alert('✅ Başvurunuz başarıyla gönderildi! En kısa sürede değerlendirilecektir.'); return false;">
+                    
+                    <div style="margin-bottom: 18px;">
+                        <label style="display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px;">🎮 Minecraft Kullanıcı Adı</label>
+                        <input type="text" placeholder="Minecraft kullanıcı adınız" required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);">
+                    </div>
+
+                    <div style="margin-bottom: 18px;">
+                        <label style="display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px;">📅 Yaş</label>
+                        <input type="number" placeholder="Yaşınız" required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);">
+                    </div>
+
+                    <div style="margin-bottom: 18px;">
+                        <label style="display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px;">💬 Discord Kullanıcı Adı</label>
+                        <input type="text" placeholder="Discord kullanıcı adınız (ör: kullanici#0001)" required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);">
+                    </div>
+
+                    <div style="margin-bottom: 18px;">
+                        <label style="display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px;">⏰ Günlük Aktiflik Süresi</label>
+                        <input type="text" placeholder="Günde kaç saat aktifsiniz?" required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);">
+                    </div>
+
+                    <div style="margin-bottom: 18px;">
+                        <label style="display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px;">📋 Daha Önce Yetkili Oldunuz mu?</label>
+                        <select required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);">
+                            <option value="">Seçiniz</option>
+                            <option>Evet, başka sunucuda yetkiliydim</option>
+                            <option>Hayır, ilk defa başvuruyorum</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-bottom: 18px;">
+                        <label style="display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px;">🎯 Hangi Pozisyona Başvuruyorsunuz?</label>
+                        <select required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);">
+                            <option value="">Seçiniz</option>
+                            <option>👑 Yardımcı Yönetici</option>
+                            <option>🛡️ Moderatör</option>
+                            <option>⚔️ PvP Yetkilisi</option>
+                            <option>🎮 Oyun İçi Yardımcı</option>
+                            <option>📢 Duyuru Yetkilisi</option>
+                        </select>
+                    </div>
+
+                    <div style="margin-bottom: 18px;">
+                        <label style="display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px;">💭 Neden Seni Seçmeliyiz?</label>
+                        <textarea rows="4" placeholder="Kendinizi ve neden bu pozisyona uygun olduğunuzu anlatın" required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);"></textarea>
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px;">📝 Eklemek İstediğiniz Not</label>
+                        <textarea rows="3" placeholder="Eklemek istediğiniz ekstra bilgiler (opsiyonel)" style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary" style="width: 100%;">📤 Başvuruyu Gönder</button>
+                </form>
+
+                <div style="text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--glass-border);">
+                    <p style="color: var(--text-muted); font-size: 14px;">📌 Başvurunuz admin panelinde incelenecektir.</p>
+                    <p style="color: var(--text-muted); font-size: 14px;">Sonuç size Discord veya e-posta ile bildirilecektir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="margin-top: 40px;">
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <p>© 2026 NovaSMP - Tüm hakları saklıdır.</p>
+                <p>🌍 Tüm Minecraft sürümleri desteklenir | ⚔️ Her yerde PvP | 💀 Yağmalama var</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💰 NovaCoin - NovaSMP</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">NovaSMP</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Ana Sayfa</a></li>
+                <li><a href="magaza.html">🛒 Mağaza</a></li>
+                <li><a href="novacoin.html" class="active">💰 NovaCoin</a></li>
+                <li><a href="kurallar.html">📋 Kurallar</a></li>
+                <li><a href="ticket.html">🎫 Destek</a></li>
+                <li><a href="#" class="discord-btn">💬 Discord</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+                <a href="giris.html" class="login-btn">👤 Giriş</a>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding-top: 120px; padding-bottom: 60px;">
+        <div class="section-header">
+            <span class="section-tag">💰 NOVACOIN</span>
+            <h2>NovaCoin Sistemi</h2>
+            <p>Sunucu ekonomisinde yeni dönem</p>
+        </div>
+
+        <div style="max-width: 1000px; margin: 0 auto; padding: 0 20px;">
+            <!-- NASIL ÇALIŞIR -->
+            <div style="background: var(--bg-card); border-radius: 16px; border: 1px solid var(--glass-border); padding: 40px; margin-bottom: 30px;">
+                <h3 style="font-family: 'Orbitron', monospace; text-align: center; margin-bottom: 30px;">📌 Nasıl Çalışır?</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                    <div style="text-align: center; padding: 20px; background: rgba(0,212,255,0.05); border-radius: 12px;">
+                        <span style="font-size: 40px;">💳</span>
+                        <h4>Para Yükle</h4>
+                        <p style="color: var(--text-muted); font-size: 14px;">PAYTR ile güvenli ödeme</p>
+                    </div>
+                    <div style="text-align: center; padding: 20px; background: rgba(0,212,255,0.05); border-radius: 12px;">
+                        <span style="font-size: 40px;">🪙</span>
+                        <h4>NovaCoin</h4>
+                        <p style="color: var(--text-muted); font-size: 14px;">1₺ = 1 NovaCoin</p>
+                    </div>
+                    <div style="text-align: center; padding: 20px; background: rgba(0,212,255,0.05); border-radius: 12px;">
+                        <span style="font-size: 40px;">🛒</span>
+                        <h4>Satın Al</h4>
+                        <p style="color: var(--text-muted); font-size: 14px;">Ürünleri NovaCoin ile al</p>
+                    </div>
+                    <div style="text-align: center; padding: 20px; background: rgba(0,212,255,0.05); border-radius: 12px;">
+                        <span style="font-size: 40px;">📤</span>
+                        <h4>Gönder</h4>
+                        <p style="color: var(--text-muted); font-size: 14px;">Arkadaşlarına gönder</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KAMPANYALAR -->
+            <div style="background: var(--bg-card); border-radius: 16px; border: 1px solid var(--glass-border); padding: 40px; margin-bottom: 30px;">
+                <h3 style="font-family: 'Orbitron', monospace; text-align: center; margin-bottom: 30px;">🎯 Aktif Kampanyalar</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px;">
+                    <div style="background: rgba(255,107,107,0.05); border: 1px solid rgba(255,107,107,0.2); border-radius: 12px; padding: 20px; text-align: center;">
+                        <span style="font-size: 32px;">⚡</span>
+                        <h4 style="color: #ff6b6b;">2x NovaCoin</h4>
+                        <p style="color: var(--text-muted); font-size: 14px;">Tüm alışverişlerde 2 kat</p>
+                        <span style="display: inline-block; margin-top: 8px; background: rgba(255,107,107,0.2); color: #ff6b6b; padding: 2px 12px; border-radius: 50px; font-size: 12px;">🔥 Sınırlı</span>
+                    </div>
+                    <div style="background: rgba(0,212,255,0.05); border: 1px solid rgba(0,212,255,0.2); border-radius: 12px; padding: 20px; text-align: center;">
+                        <span style="font-size: 32px;">🎁</span>
+                        <h4 style="color: var(--primary);">%25 Bonus</h4>
+                        <p style="color: var(--text-muted); font-size: 14px;">250₺ ve üzerine %25 bonus</p>
+                        <span style="display: inline-block; margin-top: 8px; background: rgba(0,212,255,0.2); color: var(--primary); padding: 2px 12px; border-radius: 50px; font-size: 12px;">🌟 Fırsat</span>
+                    </div>
+                    <div style="background: rgba(255,215,0,0.05); border: 1px solid rgba(255,215,0,0.2); border-radius: 12px; padding: 20px; text-align: center;">
+                        <span style="font-size: 32px;">👑</span>
+                        <h4 style="color: #ffd700;">Sponsor Özel</h4>
+                        <p style="color: var(--text-muted); font-size: 14px;">Sponsor üyelere %50 bonus</p>
+                        <span style="display: inline-block; margin-top: 8px; background: rgba(255,215,0,0.2); color: #ffd700; padding: 2px 12px; border-radius: 50px; font-size: 12px;">💎 VIP</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- HIZLI PAKETLER -->
+            <div style="background: var(--bg-card); border-radius: 16px; border: 1px solid var(--glass-border); padding: 40px;">
+                <h3 style="font-family: 'Orbitron', monospace; text-align: center; margin-bottom: 30px;">⚡ Hızlı Yükleme</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px;">
+                    <div style="text-align: center; padding: 15px; background: rgba(0,212,255,0.05); border-radius: 10px; cursor: pointer; transition: all 0.3s;" onclick="alert('Yükleme sayfasına yönlendiriliyorsunuz...')">
+                        <span style="font-size: 28px;">🪙</span>
+                        <h4>100 NovaCoin</h4>
+                        <span style="color: var(--primary); font-weight: 700;">₺100</span>
+                    </div>
+                    <div style="text-align: center; padding: 15px; background: rgba(0,212,255,0.05); border-radius: 10px; cursor: pointer; transition: all 0.3s;" onclick="alert('Yükleme sayfasına yönlendiriliyorsunuz...')">
+                        <span style="font-size: 28px;">🪙</span>
+                        <h4>250 NovaCoin</h4>
+                        <span style="color: var(--primary); font-weight: 700;">₺250</span>
+                    </div>
+                    <div style="text-align: center; padding: 15px; background: rgba(0,212,255,0.05); border-radius: 10px; cursor: pointer; transition: all 0.3s;" onclick="alert('Yükleme sayfasına yönlendiriliyorsunuz...')">
+                        <span style="font-size: 28px;">🪙</span>
+                        <h4>500 NovaCoin</h4>
+                        <span style="color: var(--primary); font-weight: 700;">₺500</span>
+                    </div>
+                    <div style="text-align: center; padding: 15px; background: rgba(0,212,255,0.05); border-radius: 10px; cursor: pointer; transition: all 0.3s;" onclick="alert('Yükleme sayfasına yönlendiriliyorsunuz...')">
+                        <span style="font-size: 28px;">🪙</span>
+                        <h4>1000 NovaCoin</h4>
+                        <span style="color: var(--primary); font-weight: 700;">₺1,000</span>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 20px;">
+                    <button class="btn-primary" onclick="alert('Ödeme sayfasına yönlendiriliyorsunuz...')">💳 NovaCoin Yükle</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer style="margin-top: 40px;">
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <p>© 2026 NovaSMP - Tüm hakları saklıdır.</p>
+                <p>🌍 Tüm Minecraft sürümleri desteklenir</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

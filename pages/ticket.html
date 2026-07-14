@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎫 Destek - NovaSMP</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">NovaSMP</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Ana Sayfa</a></li>
+                <li><a href="magaza.html">🛒 Mağaza</a></li>
+                <li><a href="novacoin.html">💰 NovaCoin</a></li>
+                <li><a href="kurallar.html">📋 Kurallar</a></li>
+                <li><a href="ticket.html" class="active">🎫 Destek</a></li>
+                <li><a href="#" class="discord-btn">💬 Discord</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+                <a href="giris.html" class="login-btn">👤 Giriş</a>
+            </div>
+        </div>
+    </nav>
+
+    <section style="padding-top: 120px; padding-bottom: 60px;">
+        <div class="section-header">
+            <span class="section-tag">🎫 DESTEK</span>
+            <h2>Destek Talebi Oluştur</h2>
+            <p>Size en kısa sürede yardımcı olalım</p>
+        </div>
+
+        <div style="max-width: 700px; margin: 0 auto; padding: 0 20px;">
+            <div style="background: var(--bg-card); border-radius: 16px; border: 1px solid var(--glass-border); padding: 40px;">
+                <form onsubmit="alert('✅ Destek talebiniz başarıyla gönderildi! En kısa sürede dönüş yapacağız.'); return false;">
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600;">👤 Minecraft Kullanıcı Adı</label>
+                        <input type="text" placeholder="Kullanıcı adınızı girin" required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);">
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600;">📧 E-posta Adresi</label>
+                        <input type="email" placeholder="E-posta adresinizi girin" required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);">
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600;">📂 Konu</label>
+                        <select required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);">
+                            <option value="">Bir konu seçin</option>
+                            <option>💰 NovaCoin Sorunu</option>
+                            <option>🛒 Satın Alma Sorunu</option>
+                            <option>🎮 Oyun İçi Sorun</option>
+                            <option>🔒 Hesap Sorunu</option>
+                            <option>📋 Kural İhlali Bildirimi</option>
+                            <option>💬 Diğer</option>
+                        </select>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <label style="display: block; margin-bottom: 8px; font-weight: 600;">📝 Mesajınız</label>
+                        <textarea rows="5" placeholder="Sorununuzu detaylıca açıklayın" required style="width: 100%; padding: 12px 16px; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 10px; color: var(--text-light);"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%;">📤 Gönder</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer style="margin-top: 40px;">
+        <div class="footer-container">
+            <div class="footer-bottom">
+                <p>© 2026 NovaSMP - Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
